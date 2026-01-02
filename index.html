@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geo Location using JS and Google Cloud</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <script defer src="script.js"></script>
+    <script
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDCQVVMpDKgO1LZzGHxAIDGhNOpkrRCiaw&callback=initMap"
+        async defer>
+</script>
+</head>
+<body>
+    <div class="header">
+        <h2>Welcome to LeadSoft Placement Academy</h2>
+    </div>
+    <div class="container">
+        <div class="contact">
+            <form id="loginForm">
+                <h2><i class="ri-info-card-line"></i> Provide Details :</h2>
+                <div class="input-field">
+                    <label>Name</label>
+                    <input type="username" name="username"/>
+                </div>
+                <div class="input-field">
+                    <label>Mobile Number</label>
+                    <input type="number" name="number"/> 
+                </div>
+                <div class="input-field">
+                    <label>Email</label>
+                    <input type="email" name="email">
+                </div>
+                <p id="msg">Thank You for submitting details. We will contact you soon!</p>
+                <button>Submit</button>
+            </form>
+        </div>
+        <div class="location">
+            <h2><i class="ri-map-pin-line"></i> Our Location</h2>
+            <div id="map"></div>
+        </div>
+    </div>
+</body>
+</html>
